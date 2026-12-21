@@ -2,7 +2,12 @@
   <img src="Resources/icon.png" width="104" alt="Apple Music Uploader 图标">
   <h1>Apple Music Uploader</h1>
   <p>把本地歌曲拖进窗口，查看它们是否真的上传到了 Apple Music 云端资料库。</p>
-  <p>macOS 14+ · SwiftUI · Python 3 · FFmpeg</p>
+  <p>
+    <img src="https://img.shields.io/badge/macOS_14%2B-24292F?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS 14+">
+    <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat&amp;logo=swift&amp;logoColor=white" alt="SwiftUI">
+    <img src="https://img.shields.io/badge/Python_3-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python 3">
+    <img src="https://img.shields.io/badge/FFmpeg-167E32?style=flat&amp;logo=ffmpeg&amp;logoColor=white" alt="FFmpeg">
+  </p>
 </div>
 
 Apple Music Uploader 是一款独立的 macOS 工具。它会检查音轨、准备兼容的音频文件，再调用 Mac 上的「音乐」App 导入歌曲。每首歌都有独立的处理记录，方便分辨导入失败、云端等待和版本重复。
